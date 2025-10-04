@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Game of Love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <div class="cartoon-container">
+                <svg class="cartoon" id="cartoon1" viewBox="0 0 100 100">
+                    <path d="M 80,60 C 95,60 95,40 80,40 C 70,25 50,25 40,40 C 25,40 25,60 40,60 Z" fill="#FFB6C1"/>
+                    <circle cx="55" cy="45" r="3" fill="#5E374D"/>
+                    <circle cx="65" cy="45" r="3" fill="#5E374D"/>
+                    <path d="M 58 52 Q 60 55 62 52" stroke="#5E374D" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <circle cx="48" cy="50" r="5" fill="#FF69B4" opacity="0.6"/>
+                    <circle cx="72" cy="50" r="5" fill="#FF69B4" opacity="0.6"/>
+                </svg>
+                <svg class="cartoon-heart" viewBox="0 0 100 100">
+                    <path d="M 50,90 C 10,50 40,20 50,40 C 60,20 90,50 50,90 Z" fill="#FF69B4"/>
+                </svg>
+                <svg class="cartoon" id="cartoon2" viewBox="0 0 100 100">
+                    <path d="M 80,60 C 95,60 95,40 80,40 C 70,25 50,25 40,40 C 25,40 25,60 40,60 Z" fill="#FFB6C1"/>
+                    <circle cx="55" cy="45" r="3" fill="#5E374D"/>
+                    <path d="M 63 45 C 65 42, 67 42, 69 45" stroke="#5E374D" stroke-width="2" fill="none"/>
+                    <path d="M 58 52 Q 60 55 62 52" stroke="#5E374D" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <circle cx="48" cy="50" r="5" fill="#FF69B4" opacity="0.6"/>
+                    <circle cx="72" cy="50" r="5" fill="#FF69B4" opacity="0.6"/>
+                </svg>
+            </div>
+            <h1 class="welcome-title">Typing Game of Love</h1>
+            <p class="welcome-text">A special game just for you!</p>
+            <button id="show-game-button" class="modal-button">Play Game</button>
+        </div>
+    </div>
+
+    <!-- Game Container -->
+    <div class="container hidden">
+        <div class="header">
+            <h1>A Note for You</h1>
+            <p>Type the words before they disappear to reveal a message!</p>
+            <div class="stats">
+                <div id="score-display">Score: 0</div>
+                <div id="words-left-display">Words Left: 15</div>
+            </div>
+        </div>
+        <div id="game-area"><div class="hearts"></div></div>
+        <input type="text" id="typing-input" placeholder="Start typing here..." autocomplete="off" disabled>
+        <button id="start-button">Start Game</button>
+    </div>
+
+    <!-- Love Letter Modal -->
+    <div class="modal-overlay" id="love-letter-modal">
+        <div class="modal-content">
+            <div class="cartoon-container">
+                <svg class="cartoon" id="end-cartoon" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="40" fill="#FFB6C1"/>
+                    <circle cx="35" cy="40" r="5" fill="#5E374D"/>
+                    <circle cx="65" cy="40" r="5" fill="#5E374D"/>
+                    <path d="M 35 60 Q 50 75 65 60" stroke="#5E374D" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <circle cx="30" cy="55" r="6" fill="#FF69B4" opacity="0.6"/>
+                    <circle cx="70" cy="55" r="6" fill="#FF69B4" opacity="0.6"/>
+                </svg>
+            </div>
+            <h2>A Love Letter</h2>
+            <p id="love-letter-text"></p>
+            <button class="modal-button" id="play-again-button">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
